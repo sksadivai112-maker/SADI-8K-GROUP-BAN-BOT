@@ -1,1 +1,19 @@
 
+{
+  "name": "sadi-8k-group-ban-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SADI_8K GROUP BAN BOT",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.6.0"
+  }
+}
+
